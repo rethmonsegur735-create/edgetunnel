@@ -1,7 +1,6 @@
 name = "edgetunnel"
-main = "_worker.js"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
@@ -11,5 +10,3 @@ id = "1d4f29731e7a42c5a75e5cb9bf970946"
 
 
 
-
-# deploy
